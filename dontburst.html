@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0D1117">
+<meta name="description" content="Don't Burst, a fast-paced arcade mobile game developed by Rayan Alharthi.">
+<meta property="og:title" content="Don't Burst">
+<meta property="og:description" content="Stay alive, dodge obstacles and beat your high score.">
+<meta property="og:image" content="https://rayan50178.github.io/dontburst.png">
+<meta property="og:url" content="https://rayan50178.github.io/dontburst.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="./dontburst.png">
+<title>Don't Burst | Rayan Alharthi</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:#0D1117;
+  color:#F5F5F5;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.7;
+}
+nav{
+  max-width:1000px;
+  margin:auto;
+  padding:22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+a{color:#B5EE57;text-decoration:none}
+.brand{font-size:25px;font-weight:800;color:white}
+.accent{color:#B5EE57}
+.lang{
+  background:#161B22;
+  border:1px solid #30363D;
+  color:white;
+  padding:10px 15px;
+  border-radius:9px;
+  cursor:pointer;
+}
+.hero{
+  max-width:850px;
+  margin:auto;
+  padding:45px 24px;
+  text-align:center;
+}
+.app-icon{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:34px;
+  box-shadow:0 12px 45px #0006;
+}
+h1{
+  font-size:clamp(40px,8vw,65px);
+  line-height:1.15;
+  margin:24px 0 12px;
+}
+.tagline{
+  font-size:21px;
+  font-weight:700;
+  color:#B5EE57;
+}
+p{color:#A0A8B3}
+.status{
+  display:inline-block;
+  background:#B5EE5715;
+  border:1px solid #B5EE5740;
+  color:#B5EE57;
+  padding:7px 16px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:700;
+}
+.stores{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:25px;
+}
+.store{
+  background:#161B22;
+  border:1px solid #30363D;
+  padding:14px 24px;
+  border-radius:12px;
+  min-width:150px;
+}
+.store small{
+  display:block;
+  color:#A0A8B3;
+}
+section{
+  max-width:1000px;
+  margin:auto;
+  padding:25px 24px;
+}
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));
+  gap:16px;
+}
+.card{
+  background:#161B22;
+  border:1px solid #30363D;
+  border-radius:18px;
+  padding:22px;
+}
+.card h3{margin:0}
+.card p{margin-bottom:0}
+footer{
+  text-align:center;
+  padding:35px 20px;
+  margin-top:40px;
+  border-top:1px solid #30363D;
+  font-size:13px;
+  color:#A0A8B3;
+}
+footer a{margin-inline:10px}
+a:focus-visible,button:focus-visible{
+  outline:2px solid #B5EE57;
+  outline-offset:4px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="brand" href="./">RA<span class="accent">.</span></a>
+  <button class="lang" id="language">العربية</button>
+</nav>
+
+<header class="hero">
+
+  <img class="app-icon"
+       src="./dontburst.png"
+       alt="Don't Burst">
+
+  <h1>Don't Burst<span class="accent">.</span></h1>
+
+  <div class="tagline"
+       data-en="One balloon. One challenge."
+       data-ar="بالون واحد. تحدٍ واحد.">
+    One balloon. One challenge.
+  </div>
+
+  <p data-en="Stay alive, dodge obstacles, test your reflexes and beat your personal high score."
+     data-ar="حافظ على بالونك، وتفادَ العقبات، واختبر سرعة استجابتك وحطّم رقمك القياسي.">
+    Stay alive, dodge obstacles, test your reflexes and beat your personal high score.
+  </p>
+
+  <span class="status"
+        data-en="COMING SOON"
+        data-ar="قريبًا">
+    COMING SOON
+  </span>
+
+  <div class="stores">
+    <div class="store">
+      <small data-en="Coming soon to" data-ar="قريبًا على">Coming soon to</small>
+      <strong>App Store</strong>
+    </div>
+
+    <div class="store">
+      <small data-en="Coming soon to" data-ar="قريبًا على">Coming soon to</small>
+      <strong>Google Play</strong>
+    </div>
+  </div>
+
+</header>
+
+<main>
+
+<section>
+  <h2 data-en="The Challenge" data-ar="التحدي">The Challenge</h2>
+
+  <div class="features">
+
+    <article class="card">
+      <h3 data-en="Simple Controls" data-ar="تحكم بسيط">
+        Simple Controls
+      </h3>
+      <p data-en="Easy to learn, challenging to master."
+         data-ar="سهلة التعلم، صعبة الإتقان.">
+        Easy to learn, challenging to master.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-en="Beat Your Best" data-ar="حطّم رقمك">
+        Beat Your Best
+      </h3>
+      <p data-en="Push your limits and improve your high score."
+         data-ar="تجاوز حدودك وحسّن رقمك القياسي.">
+        Push your limits and improve your high score.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-en="Quick Sessions" data-ar="جولات سريعة">
+        Quick Sessions
+      </h3>
+      <p data-en="Jump into the action whenever you have a moment."
+         data-ar="استمتع بالتحدي في أي وقت.">
+        Jump into the action whenever you have a moment.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-en="Play Offline" data-ar="العب بدون إنترنت">
+        Play Offline
+      </h3>
+      <p data-en="Enjoy the core gameplay without an internet connection."
+         data-ar="استمتع باللعب الأساسي دون الحاجة إلى اتصال بالإنترنت.">
+        Enjoy the core gameplay without an internet connection.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2 data-en="Need Help?" data-ar="تحتاج مساعدة؟">
+      Need Help?
+    </h2>
+    <p data-en="Contact me for technical support, feedback or suggestions."
+       data-ar="تواصل معي للدعم الفني أو الملاحظات والاقتراحات.">
+      Contact me for technical support, feedback or suggestions.
+    </p>
+    <a href="./support.html"
+       data-en="Contact Support"
+       data-ar="الدعم الفني">
+      Contact Support
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="./" data-en="Home" data-ar="الرئيسية">Home</a>
+  <a href="./support.html" data-en="Support" data-ar="الدعم">Support</a>
+  <p>© 2026 Rayan Alharthi</p>
+</footer>
+
+<script>
+let lang='en';
+
+function setLanguage(value){
+  lang=value;
+  document.documentElement.lang=value;
+  document.documentElement.dir=value==='ar'?'rtl':'ltr';
+
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    el.textContent=el.dataset[value];
+  });
+
+  document.getElementById('language').textContent=
+    value==='ar'?'English':'العربية';
+
+  try{localStorage.setItem('language',value)}catch(e){}
+}
+
+document.getElementById('language').addEventListener('click',()=>{
+  setLanguage(lang==='en'?'ar':'en');
+});
+
+try{
+  if(localStorage.getItem('language')==='ar'){
+    setLanguage('ar');
+  }
+}catch(e){}
+</script>
+
+</body>
+</html>
