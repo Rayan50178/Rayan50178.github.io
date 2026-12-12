@@ -8,10 +8,10 @@
 
 <title>Don't Burst | Rayan Alharthi</title>
 
-<meta name="description" content="Don't Burst is a pressure-management arcade game. Tap bubbles between 70% and 99%, manage rising pressure, and beat your high score.">
+<meta name="description" content="Don't Burst is a fast-paced arcade game where timing, rising pressure and split-second decisions put your skills to the test.">
 
 <meta property="og:title" content="Don't Burst">
-<meta property="og:description" content="Three bubbles. Rising pressure. Perfect timing. How long can you survive?">
+<meta property="og:description" content="Every tap changes everything. Master the pressure and push your limits.">
 <meta property="og:image" content="https://rayan50178.github.io/dontburst.png">
 <meta property="og:url" content="https://rayan50178.github.io/dontburst.html">
 <meta property="og:type" content="website">
@@ -35,6 +35,7 @@ body {
   font-family: -apple-system, BlinkMacSystemFont,
     "Segoe UI", Tahoma, sans-serif;
   line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -75,7 +76,7 @@ nav {
 .hero {
   max-width: 850px;
   margin: auto;
-  padding: 45px 24px;
+  padding: 55px 24px 45px;
   text-align: center;
 }
 
@@ -88,13 +89,14 @@ nav {
 }
 
 h1 {
-  font-size: clamp(40px, 8vw, 65px);
+  font-size: clamp(42px, 8vw, 72px);
   line-height: 1.15;
   margin: 24px 0 12px;
+  letter-spacing: -1.5px;
 }
 
 .tagline {
-  font-size: 21px;
+  font-size: clamp(21px, 4vw, 27px);
   font-weight: 700;
   color: #B5EE57;
 }
@@ -104,8 +106,9 @@ p {
 }
 
 .hero p {
-  max-width: 600px;
-  margin: 18px auto;
+  max-width: 620px;
+  margin: 20px auto 25px;
+  font-size: 17px;
 }
 
 .status {
@@ -117,6 +120,7 @@ p {
   border-radius: 30px;
   font-size: 12px;
   font-weight: 700;
+  letter-spacing: 0.5px;
 }
 
 .stores {
@@ -124,13 +128,13 @@ p {
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
-  margin-top: 25px;
+  margin-top: 24px;
 }
 
 .store {
   background: #161B22;
   border: 1px solid #30363D;
-  padding: 14px 24px;
+  padding: 12px 24px;
   border-radius: 12px;
   min-width: 145px;
 }
@@ -138,23 +142,37 @@ p {
 .store small {
   display: block;
   color: #A0A8B3;
+  font-size: 11px;
+}
+
+.store strong {
+  font-size: 16px;
 }
 
 section {
   max-width: 1050px;
   margin: auto;
-  padding: 25px 24px;
+  padding: 35px 24px;
 }
 
-h2 {
-  font-size: 28px;
-  margin-bottom: 20px;
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title h2 {
+  font-size: clamp(26px, 5vw, 36px);
+  margin: 0 0 10px;
+}
+
+.section-title p {
+  max-width: 580px;
+  margin: auto;
 }
 
 .features {
   display: grid;
-  grid-template-columns:
-    repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
@@ -162,106 +180,75 @@ h2 {
   background: #161B22;
   border: 1px solid #30363D;
   border-radius: 18px;
-  padding: 24px;
+  padding: 25px;
+}
+
+.feature-icon {
+  width: 46px;
+  height: 46px;
+  background: #B5EE5710;
+  border: 1px solid #B5EE5725;
+  color: #B5EE57;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.feature-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .card h3 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
+  font-size: 19px;
 }
 
 .card p {
   margin: 0;
+  font-size: 15px;
 }
 
-.rule {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding: 18px 0;
-}
-
-.rule + .rule {
-  border-top: 1px solid #30363D;
-}
-
-.rule-number {
-  font-size: 19px;
-  font-weight: 800;
-  min-width: 83px;
+.challenge {
   text-align: center;
-  direction: ltr;
+  background: radial-gradient(
+    ellipse at top,
+    #B5EE570B,
+    transparent 75%
+  ), #161B22;
+  border: 1px solid #30363D;
+  border-radius: 22px;
+  padding: 45px 24px;
 }
 
-.safe {
-  color: #B5EE57;
+.challenge h2 {
+  font-size: clamp(27px, 6vw, 42px);
+  margin: 0 0 14px;
+  line-height: 1.3;
 }
 
-.danger {
-  color: #FF777D;
+.challenge p {
+  max-width: 570px;
+  margin: auto;
+  font-size: 16px;
 }
 
-.rule h3 {
-  margin: 0;
-  font-size: 17px;
-}
-
-.rule p {
-  margin: 3px 0 0;
-  font-size: 14px;
-}
-
-.score-row {
+.support {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 0;
-  border-bottom: 1px solid #30363D;
+  gap: 20px;
 }
 
-.score-row:last-child {
-  border-bottom: 0;
-}
-
-.score-range {
-  font-weight: 600;
-  direction: ltr;
-}
-
-.points {
-  color: #B5EE57;
-  font-weight: 800;
-  direction: ltr;
-}
-
-.progression {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 10px;
-}
-
-.level {
-  background: #0D1117;
-  border: 1px solid #30363D;
-  border-radius: 12px;
-  padding: 16px 6px;
-  text-align: center;
-}
-
-.level strong {
-  display: block;
-  color: #B5EE57;
-  font-size: 27px;
-}
-
-.level span {
-  display: block;
-  font-size: 12px;
-  color: #A0A8B3;
-}
-
-.level small {
-  font-size: 12px;
-  color: #F5F5F5;
+.support h3 {
+  margin: 0 0 6px;
 }
 
 .button {
@@ -269,15 +256,20 @@ h2 {
   background: #B5EE57;
   color: #102D25;
   border-radius: 10px;
-  padding: 13px 22px;
+  padding: 12px 22px;
   font-weight: 700;
-  margin-top: 18px;
+  white-space: nowrap;
+  transition: opacity .2s;
+}
+
+.button:hover {
+  opacity: .85;
 }
 
 footer {
   text-align: center;
   padding: 35px 20px;
-  margin-top: 40px;
+  margin-top: 30px;
   border-top: 1px solid #30363D;
   font-size: 13px;
   color: #A0A8B3;
@@ -287,15 +279,19 @@ footer a {
   margin-inline: 10px;
 }
 
+footer p {
+  margin: 16px 0 0;
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid #B5EE57;
   outline-offset: 4px;
 }
 
-@media (max-width: 600px) {
-  .progression {
-    grid-template-columns: repeat(3, 1fr);
+@media (max-width: 750px) {
+  .features {
+    grid-template-columns: 1fr;
   }
 
   .hero {
@@ -307,11 +303,20 @@ button:focus-visible {
     height: 130px;
     border-radius: 30px;
   }
+
+  .support {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
   }
 }
 </style>
@@ -320,6 +325,7 @@ button:focus-visible {
 <body>
 
 <nav>
+
   <a class="brand" href="./" aria-label="Home">
     RA<span class="accent">.</span>
   </a>
@@ -327,28 +333,31 @@ button:focus-visible {
   <button class="lang" id="language" type="button">
     العربية
   </button>
+
 </nav>
 
 <header class="hero">
 
   <img class="app-icon"
        src="./dontburst.png"
-       alt="Don't Burst app icon">
+       alt="Don't Burst app icon"
+       width="150"
+       height="150">
 
   <h1>Don't Burst<span class="accent">.</span></h1>
 
   <div class="tagline"
-       data-en="Rising pressure. Perfect timing."
-       data-ar="ضغط متزايد. توقيت مثالي.">
-    Rising pressure. Perfect timing.
+       data-en="Every tap changes everything."
+       data-ar="كل ضغطة تغيّر كل شيء.">
+    Every tap changes everything.
   </div>
 
-  <p data-en="Every bubble is filling up. Tap at the right moment, manage the pressure spreading between bubbles, and keep them all from bursting. How long can you last?"
-     data-ar="تمتلئ جميع الفقاعات باستمرار. اضغط في اللحظة المناسبة، وتحكّم بالضغط المنتقل بينها، وامنعها جميعًا من الانفجار. إلى متى تستطيع الصمود؟">
-    Every bubble is filling up. Tap at the right moment,
-    manage the pressure spreading between bubbles,
-    and keep them all from bursting.
-    How long can you last?
+  <p data-en="A fast-paced arcade challenge where timing is everything. Release the pressure at the perfect moment, keep the bubbles from bursting, and stay in control as the challenge intensifies."
+     data-ar="تحدٍ سريع يعتمد على دقة التوقيت. فرّغ الضغط في اللحظة المثالية، وامنع الفقاعات من الانفجار، وحافظ على سيطرتك مع تصاعد صعوبة التحدي.">
+    A fast-paced arcade challenge where timing is
+    everything. Release the pressure at the perfect
+    moment, keep the bubbles from bursting, and stay
+    in control as the challenge intensifies.
   </p>
 
   <span class="status"
@@ -383,284 +392,91 @@ button:focus-visible {
 
 <section>
 
-  <h2 data-en="How to Play" data-ar="طريقة اللعب">
-    How to Play
-  </h2>
+  <div class="section-title">
 
-  <div class="card">
+    <h2 data-en="Simple to play. Hard to master."
+        data-ar="سهلة التعلم. صعبة الإتقان.">
+      Simple to play. Hard to master.
+    </h2>
 
-    <div class="rule">
-      <div class="rule-number danger">0–69%</div>
-      <div>
-        <h3 data-en="Too Early"
-            data-ar="مبكر جدًا">
-          Too Early
-        </h3>
-        <p data-en="Tapping too early ends your run."
-           data-ar="الضغط قبل وصول الفقاعة إلى 70% ينهي الجولة.">
-          Tapping too early ends your run.
-        </p>
-      </div>
-    </div>
-
-    <div class="rule">
-      <div class="rule-number safe">70–99%</div>
-      <div>
-        <h3 data-en="Tap Now"
-            data-ar="اضغط الآن">
-          Tap Now
-        </h3>
-        <p data-en="Release the bubble's pressure and earn points."
-           data-ar="فرّغ ضغط الفقاعة واحصل على النقاط.">
-          Release the bubble's pressure and earn points.
-        </p>
-      </div>
-    </div>
-
-    <div class="rule">
-      <div class="rule-number danger">100%</div>
-      <div>
-        <h3 data-en="Burst"
-            data-ar="انفجار">
-          Burst
-        </h3>
-        <p data-en="If any bubble reaches 100%, your run ends."
-           data-ar="إذا وصلت أي فقاعة إلى 100% تنتهي الجولة.">
-          If any bubble reaches 100%, your run ends.
-        </p>
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-<section>
-
-  <h2 data-en="Master the Pressure"
-      data-ar="تحكّم بالضغط">
-    Master the Pressure
-  </h2>
-
-  <div class="card">
-    <p data-en="Every successful tap releases one bubble's pressure while increasing the pressure in all the others. You must watch every bubble, plan your next tap, and react before it is too late."
-       data-ar="كل ضغطة ناجحة تفرّغ ضغط فقاعة واحدة وتزيد الضغط في جميع الفقاعات الأخرى. راقب الفقاعات كلها، وخطّط لضغطتك التالية، وتصرّف قبل فوات الأوان.">
-      Every successful tap releases one bubble's pressure
-      while increasing the pressure in all the others.
-      You must watch every bubble, plan your next tap,
-      and react before it is too late.
+    <p data-en="A simple idea with an increasingly intense challenge."
+       data-ar="فكرة بسيطة وتحدٍ يزداد حماسًا مع كل لحظة.">
+      A simple idea with an increasingly intense
+      challenge.
     </p>
-  </div>
-
-</section>
-
-<section>
-
-  <h2 data-en="Risk and Reward"
-      data-ar="المخاطرة والمكافأة">
-    Risk and Reward
-  </h2>
-
-  <p data-en="Waiting longer can earn you more points. But waiting too long ends your run."
-     data-ar="الانتظار لفترة أطول قد يمنحك نقاطًا أكثر، لكن التأخر عن اللحظة المناسبة ينهي جولتك.">
-    Waiting longer can earn you more points.
-    But waiting too long ends your run.
-  </p>
-
-  <div class="card">
-
-    <div class="score-row">
-      <span class="score-range">70–79%</span>
-      <span class="points">+1</span>
-    </div>
-
-    <div class="score-row">
-      <span class="score-range">80–89%</span>
-      <span class="points">+2</span>
-    </div>
-
-    <div class="score-row">
-      <span class="score-range">90–94%</span>
-      <span class="points">+3</span>
-    </div>
-
-    <div class="score-row">
-      <span class="score-range">95–99%</span>
-      <span class="points">+5</span>
-    </div>
 
   </div>
-
-</section>
-
-<section>
-
-  <h2 data-en="More Bubbles. More Pressure."
-      data-ar="فقاعات أكثر. ضغط أكبر.">
-    More Bubbles. More Pressure.
-  </h2>
-
-  <p data-en="Start with three bubbles and unlock more as your score increases. Reach eight bubbles and keep pushing your limits as the pressure builds."
-     data-ar="ابدأ بثلاث فقاعات وافتح المزيد مع ارتفاع نقاطك. وصل إلى ثماني فقاعات واستمر في تحدي نفسك مع تزايد الضغط والسرعة.">
-    Start with three bubbles and unlock more
-    as your score increases. Reach eight bubbles
-    and keep pushing your limits as the pressure builds.
-  </p>
-
-  <div class="card">
-
-    <div class="progression">
-
-      <div class="level">
-        <strong>3</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small data-en="Start"
-               data-ar="البداية">Start</small>
-      </div>
-
-      <div class="level">
-        <strong>4</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small>20</small>
-      </div>
-
-      <div class="level">
-        <strong>5</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small>45</small>
-      </div>
-
-      <div class="level">
-        <strong>6</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small>75</small>
-      </div>
-
-      <div class="level">
-        <strong>7</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small>110</small>
-      </div>
-
-      <div class="level">
-        <strong>8</strong>
-        <span data-en="Bubbles"
-              data-ar="فقاعات">Bubbles</span>
-        <small>150</small>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section>
-
-  <h2 data-en="Game Features"
-      data-ar="مميزات اللعبة">
-    Game Features
-  </h2>
 
   <div class="features">
 
     <article class="card">
-      <h3 data-en="One-Touch Gameplay"
-          data-ar="اللعب بلمسة واحدة">
-        One-Touch Gameplay
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3 2"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Perfect Timing"
+          data-ar="التوقيت المثالي">
+        Perfect Timing
       </h3>
-      <p data-en="Simple tap controls. Easy to understand, challenging to master."
-         data-ar="تحكم بسيط باللمس، سهل الفهم وصعب الإتقان.">
-        Simple tap controls.
-        Easy to understand, challenging to master.
+
+      <p data-en="Tap between 70% and 99%. Wait longer for more points, but one wrong move can end your run."
+         data-ar="اضغط بين 70% و99%. انتظر أكثر لتحصل على نقاط أعلى، لكن خطأ واحدًا قد ينهي جولتك.">
+        Tap between 70% and 99%.
+        Wait longer for more points,
+        but one wrong move can end your run.
       </p>
+
     </article>
 
     <article class="card">
-      <h3 data-en="Progressive Difficulty"
-          data-ar="صعوبة متدرجة">
-        Progressive Difficulty
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <circle cx="5" cy="12" r="3"/>
+          <circle cx="19" cy="5" r="3"/>
+          <circle cx="19" cy="19" r="3"/>
+          <path d="M8 11l8-5M8 13l8 5"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Master the Pressure"
+          data-ar="تحكّم بالضغط">
+        Master the Pressure
       </h3>
-      <p data-en="More bubbles and faster filling put your timing and concentration to the test."
-         data-ar="فقاعات أكثر وامتلاء أسرع لاختبار توقيتك وتركيزك.">
-        More bubbles and faster filling put your timing
-        and concentration to the test.
+
+      <p data-en="Releasing one bubble increases the pressure in all the others. Every decision matters."
+         data-ar="تفريغ ضغط فقاعة واحدة يزيد الضغط في جميع الفقاعات الأخرى. لكل قرار تأثير.">
+        Releasing one bubble increases the pressure
+        in all the others. Every decision matters.
       </p>
+
     </article>
 
     <article class="card">
-      <h3 data-en="Personal High Score"
-          data-ar="رقمك القياسي">
-        Personal High Score
-      </h3>
-      <p data-en="Your best score is saved locally. Challenge yourself to beat it."
-         data-ar="يُحفظ رقمك القياسي على جهازك، لتتحدى نفسك وتحطمه في المحاولات القادمة.">
-        Your best score is saved locally.
-        Challenge yourself to beat it.
-      </p>
-    </article>
 
-    <article class="card">
-      <h3 data-en="Instant Retry"
-          data-ar="إعادة المحاولة فورًا">
-        Instant Retry
-      </h3>
-      <p data-en="Start a fresh run quickly and put your skills to the test again."
-         data-ar="ابدأ جولة جديدة بسرعة واختبر مهاراتك مرة أخرى.">
-        Start a fresh run quickly and put your skills
-        to the test again.
-      </p>
-    </article>
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 20h18"/>
+          <path d="M6 16v-4M12 16V8M18 16V3"/>
+        </svg>
+      </div>
 
-    <article class="card">
-      <h3 data-en="Sound and Haptics"
-          data-ar="الصوت والاهتزاز">
-        Sound and Haptics
+      <h3 data-en="Escalating Challenge"
+          data-ar="تحدٍ متصاعد">
+        Escalating Challenge
       </h3>
-      <p data-en="Responsive sound effects and haptic feedback make every tap feel satisfying."
-         data-ar="مؤثرات صوتية وتفاعل بالاهتزاز يمنحان كل ضغطة إحساسًا مميزًا.">
-        Responsive sound effects and haptic feedback
-        make every tap feel satisfying.
-      </p>
-    </article>
 
-    <article class="card">
-      <h3 data-en="Play Offline"
-          data-ar="العب دون إنترنت">
-        Play Offline
-      </h3>
-      <p data-en="Enjoy the core gameplay without an internet connection."
-         data-ar="استمتع باللعب الأساسي دون الحاجة إلى اتصال بالإنترنت.">
-        Enjoy the core gameplay without an internet connection.
+      <p data-en="Start with three bubbles and progress to eight. Rising speed and pressure constantly test your focus and reflexes."
+         data-ar="ابدأ بثلاث فقاعات وصولًا إلى ثماني فقاعات، مع سرعة وضغط متزايدين يختبران تركيزك وسرعة استجابتك.">
+        Start with three bubbles and progress to eight.
+        Rising speed and pressure constantly test
+        your focus and reflexes.
       </p>
-    </article>
 
-    <article class="card">
-      <h3 data-en="Pause and Resume"
-          data-ar="إيقاف واستئناف اللعب">
-        Pause and Resume
-      </h3>
-      <p data-en="Pause your run whenever you need a break and resume when you are ready."
-         data-ar="أوقف الجولة مؤقتًا عند الحاجة واستأنف اللعب عندما تكون مستعدًا.">
-        Pause your run whenever you need a break
-        and resume when you are ready.
-      </p>
-    </article>
-
-    <article class="card">
-      <h3 data-en="Arabic and English"
-          data-ar="العربية والإنجليزية">
-        Arabic and English
-      </h3>
-      <p data-en="Enjoy Don't Burst in your preferred supported language."
-         data-ar="استمتع بلعبة Don't Burst باللغة العربية أو الإنجليزية.">
-        Enjoy Don't Burst in your preferred supported language.
-      </p>
     </article>
 
   </div>
@@ -669,18 +485,42 @@ button:focus-visible {
 
 <section>
 
-  <div class="card">
+  <div class="challenge">
 
-    <h2 data-en="Need Help?"
-        data-ar="تحتاج مساعدة؟">
-      Need Help?
+    <h2 data-en="How long can you last?"
+        data-ar="إلى متى تستطيع الصمود؟">
+      How long can you last?
     </h2>
 
-    <p data-en="Visit the support page for technical assistance, bug reports, feedback and suggestions."
-       data-ar="تفضل بزيارة صفحة الدعم الفني للمساعدة التقنية والإبلاغ عن المشكلات وتقديم الملاحظات والاقتراحات.">
-      Visit the support page for technical assistance,
-      bug reports, feedback and suggestions.
+    <p data-en="Push your limits, chase your personal best, and discover how far you can go. Every run is another chance to beat your high score."
+       data-ar="تجاوز حدودك، وتحدَّ نفسك، واكتشف إلى أي مدى تستطيع الوصول. كل جولة فرصة جديدة لتحطيم رقمك القياسي.">
+      Push your limits, chase your personal best,
+      and discover how far you can go.
+      Every run is another chance to beat
+      your high score.
     </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="card support">
+
+    <div>
+
+      <h3 data-en="Game Support"
+          data-ar="الدعم الفني">
+        Game Support
+      </h3>
+
+      <p data-en="Technical assistance, feedback and bug reports."
+         data-ar="المساعدة التقنية والملاحظات والإبلاغ عن المشكلات.">
+        Technical assistance, feedback and bug reports.
+      </p>
+
+    </div>
 
     <a class="button"
        href="./support.html"
@@ -725,25 +565,25 @@ button:focus-visible {
 let lang = 'en';
 
 function setLanguage(value) {
-  lang = value;
+  lang = value === 'ar' ? 'ar' : 'en';
 
-  document.documentElement.lang = value;
+  document.documentElement.lang = lang;
   document.documentElement.dir =
-    value === 'ar' ? 'rtl' : 'ltr';
+    lang === 'ar' ? 'rtl' : 'ltr';
 
   document.querySelectorAll('[data-en]').forEach(el => {
-    el.textContent = el.dataset[value];
+    el.textContent = el.dataset[lang];
   });
 
   document.getElementById('language').textContent =
-    value === 'ar' ? 'English' : 'العربية';
+    lang === 'ar' ? 'English' : 'العربية';
 
-  document.title = value === 'ar'
+  document.title = lang === 'ar'
     ? "Don't Burst | ريان الحارثي"
     : "Don't Burst | Rayan Alharthi";
 
   try {
-    localStorage.setItem('language', value);
+    localStorage.setItem('language', lang);
   } catch (e) {}
 }
 
@@ -753,10 +593,10 @@ document.getElementById('language')
   });
 
 try {
-  if (localStorage.getItem('language') === 'ar') {
-    setLanguage('ar');
-  }
-} catch (e) {}
+  setLanguage(localStorage.getItem('language') || 'en');
+} catch (e) {
+  setLanguage('en');
+}
 </script>
 
 </body>
