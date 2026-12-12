@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0D1117">
+<meta name="description" content="Rayan Alharthi, independent game developer from Saudi Arabia. Discover my games and upcoming projects.">
+
+<title>Rayan Alharthi | Independent Game Developer</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0D1117;
+  color: #F5F5F5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.accent {
+  color: #B5EE57;
+}
+
+nav a {
+  color: #A0A8B3;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 14px;
+}
+
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  padding: 100px 24px 90px;
+}
+
+.eyebrow {
+  color: #B5EE57;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(42px, 9vw, 88px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #A0A8B3;
+  max-width: 550px;
+  font-size: 18px;
+}
+
+.button {
+  display: inline-block;
+  background: #B5EE57;
+  color: #102D25;
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 28px;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 24px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 20px;
+}
+
+.game {
+  background: #161B22;
+  border: 1px solid #30363D;
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.status {
+  color: #B5EE57;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.game h3 {
+  font-size: 27px;
+  margin: 14px 0;
+}
+
+.game p, .about p {
+  color: #A0A8B3;
+}
+
+.platform {
+  display: inline-block;
+  margin-top: 24px;
+  color: #A0A8B3;
+  font-size: 13px;
+}
+
+footer {
+  border-top: 1px solid #30363D;
+  text-align: center;
+  padding: 32px 20px;
+  margin-top: 60px;
+  font-size: 13px;
+  color: #A0A8B3;
+}
+
+a:focus-visible {
+  outline: 2px solid #B5EE57;
+  outline-offset: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="brand">RA<span class="accent">.</span></div>
+  <div>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="eyebrow">
+    INDEPENDENT GAME DEVELOPER
+  </span>
+
+  <h1>Rayan<br>Alharthi<span class="accent">.</span></h1>
+
+  <p>
+    An independent game developer from Saudi Arabia,
+    creating fun, engaging and memorable mobile games.
+  </p>
+
+  <a class="button" href="#games">Explore My Games</a>
+</header>
+
+<main>
+
+<section id="games">
+  <h2>My Games<span class="accent">.</span></h2>
+
+  <div class="games">
+
+    <article class="game">
+      <span class="status">IN TESTING</span>
+      <h3>Don't Burst</h3>
+      <p>
+        Test your reflexes, survive the challenge
+        and beat your high score.
+        One more try?
+      </p>
+      <span class="platform">iOS / Android</span>
+    </article>
+
+    <article class="game">
+      <span class="status">IN DEVELOPMENT</span>
+      <h3>Loading Station Tycoon</h3>
+      <p>
+        Build, manage and expand your own
+        loading station.
+      </p>
+      <span class="platform">Mobile Game</span>
+    </article>
+
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Me<span class="accent">.</span></h2>
+
+  <p>
+    I'm Rayan Alharthi, an independent game developer
+    from Saudi Arabia with a passion for creating
+    enjoyable and accessible gaming experiences.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Rayan Alharthi. All rights reserved.
+</footer>
+
+</body>
+</html>
