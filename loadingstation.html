@@ -1,1 +1,491 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0D1117">
+
+<title>Loading Station Tycoon | Rayan Alharthi</title>
+
+<meta name="description" content="Build, manage and expand your own loading station in Loading Station Tycoon, an upcoming mobile management game.">
+
+<meta property="og:title" content="Loading Station Tycoon">
+<meta property="og:description" content="Start small. Manage operations. Build your loading station empire.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rayan50178.github.io/loadingstation.html">
+
+<link rel="canonical" href="https://rayan50178.github.io/loadingstation.html">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0D1117;
+  color: #F5F5F5;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #B5EE57;
+  text-decoration: none;
+}
+
+nav {
+  max-width: 1050px;
+  margin: auto;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 25px;
+  font-weight: 800;
+  color: white;
+}
+
+.accent {
+  color: #B5EE57;
+}
+
+.lang {
+  background: #161B22;
+  border: 1px solid #30363D;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 9px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+}
+
+.hero {
+  max-width: 850px;
+  margin: auto;
+  padding: 65px 24px 40px;
+  text-align: center;
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 65px);
+  line-height: 1.2;
+  margin: 24px 0 16px;
+  letter-spacing: -1px;
+}
+
+.tagline {
+  font-size: clamp(20px, 4vw, 26px);
+  font-weight: 700;
+  color: #B5EE57;
+}
+
+p {
+  color: #A0A8B3;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 20px auto 25px;
+  font-size: 17px;
+}
+
+.status {
+  display: inline-block;
+  background: #E3A54F15;
+  border: 1px solid #E3A54F40;
+  color: #E3A54F;
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 28px 24px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.section-title h2 {
+  font-size: clamp(26px, 5vw, 34px);
+  margin: 0;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #161B22;
+  border: 1px solid #30363D;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.feature-icon {
+  width: 46px;
+  height: 46px;
+  background: #B5EE5710;
+  border: 1px solid #B5EE5725;
+  color: #B5EE57;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.feature-icon svg {
+  width: 25px;
+  height: 25px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.support {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.support h3 {
+  margin: 0 0 6px;
+}
+
+.button {
+  display: inline-block;
+  background: #B5EE57;
+  color: #102D25;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.button:hover {
+  opacity: .85;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 30px;
+  border-top: 1px solid #30363D;
+  font-size: 13px;
+  color: #A0A8B3;
+}
+
+footer a {
+  margin-inline: 10px;
+}
+
+footer p {
+  margin: 16px 0 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #B5EE57;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 35px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .support {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+  <a class="brand" href="./" aria-label="Home">
+    RA<span class="accent">.</span>
+  </a>
+
+  <button class="lang" id="language" type="button">
+    العربية
+  </button>
+
+</nav>
+
+<header class="hero">
+
+  <span class="status"
+        data-en="IN DEVELOPMENT"
+        data-ar="قيد التطوير">
+    IN DEVELOPMENT
+  </span>
+
+  <h1 dir="ltr">
+    Loading Station Tycoon<span class="accent">.</span>
+  </h1>
+
+  <div class="tagline"
+       data-en="Start small. Think big."
+       data-ar="ابدأ صغيرًا. فكّر بطموح.">
+    Start small. Think big.
+  </div>
+
+  <p data-en="Take control of your own loading station. Manage trucks, upgrade equipment, hire operators and expand your operations. Turn a small station into a growing industrial business."
+     data-ar="تولَّ إدارة محطة التحميل الخاصة بك. نظّم حركة الشاحنات، وطوّر المعدات، ووظّف المشغلين، ووسّع عملياتك. حوّل محطتك الصغيرة إلى مشروع صناعي متنامٍ.">
+    Take control of your own loading station.
+    Manage trucks, upgrade equipment, hire operators
+    and expand your operations. Turn a small station
+    into a growing industrial business.
+  </p>
+
+</header>
+
+<main>
+
+<section>
+
+  <div class="section-title">
+    <h2 data-en="Game Features"
+        data-ar="مميزات اللعبة">
+      Game Features
+    </h2>
+  </div>
+
+  <div class="features">
+
+    <article class="card">
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="2" y="5" width="13" height="12" rx="2"/>
+          <path d="M15 9h4l3 4v4h-7"/>
+          <circle cx="6" cy="18" r="2"/>
+          <circle cx="18" cy="18" r="2"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Manage Operations"
+          data-ar="إدارة العمليات">
+        Manage Operations
+      </h3>
+
+      <p data-en="Manage incoming trucks and keep your loading operations running efficiently."
+         data-ar="أدر الشاحنات القادمة وحافظ على كفاءة عمليات التحميل في محطتك.">
+        Manage incoming trucks and keep your
+        loading operations running efficiently.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21V3"/>
+          <path d="m5 10 7-7 7 7"/>
+          <path d="M5 21h14"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Upgrade Equipment"
+          data-ar="تطوير المعدات">
+        Upgrade Equipment
+      </h3>
+
+      <p data-en="Invest your earnings in faster loading and more profitable operations."
+         data-ar="استثمر أرباحك في تسريع عمليات التحميل وزيادة ربحية محطتك.">
+        Invest your earnings in faster loading
+        and more profitable operations.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M2 21v-3a7 7 0 0 1 14 0v3"/>
+          <path d="M17 4a4 4 0 0 1 0 8"/>
+          <path d="M18 15a5 5 0 0 1 4 5"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Build Your Team"
+          data-ar="كوّن فريقك">
+        Build Your Team
+      </h3>
+
+      <p data-en="Hire operators, automate loading tasks and manage your operating costs."
+         data-ar="وظّف المشغلين، وأتمت مهام التحميل، وأدر تكاليف التشغيل.">
+        Hire operators, automate loading tasks
+        and manage your operating costs.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="10" width="7" height="11" rx="1"/>
+          <rect x="14" y="3" width="7" height="18" rx="1"/>
+          <path d="M6 6V2M4 4h4"/>
+        </svg>
+      </div>
+
+      <h3 data-en="Expand Your Station"
+          data-ar="وسّع محطتك">
+        Expand Your Station
+      </h3>
+
+      <p data-en="Unlock additional loading bays and grow your station as your business progresses."
+         data-ar="افتح منصات تحميل إضافية ووسّع محطتك مع نمو أعمالك.">
+        Unlock additional loading bays and grow
+        your station as your business progresses.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="card support">
+
+    <div>
+
+      <h3 data-en="Game Support"
+          data-ar="الدعم الفني">
+        Game Support
+      </h3>
+
+      <p data-en="Questions, feedback and suggestions."
+         data-ar="الاستفسارات والملاحظات والاقتراحات.">
+        Questions, feedback and suggestions.
+      </p>
+
+    </div>
+
+    <a class="button"
+       href="./support.html"
+       data-en="Contact Support"
+       data-ar="الدعم الفني">
+      Contact Support
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <a href="./"
+     data-en="Home"
+     data-ar="الرئيسية">
+    Home
+  </a>
+
+  <a href="./support.html"
+     data-en="Support"
+     data-ar="الدعم الفني">
+    Support
+  </a>
+
+  <p data-en="Developed by Rayan Alharthi"
+     data-ar="تطوير ريان الحارثي">
+    Developed by Rayan Alharthi
+  </p>
+
+  <p data-en="© 2026 Rayan Alharthi. All rights reserved."
+     data-ar="© 2026 ريان الحارثي. جميع الحقوق محفوظة.">
+    © 2026 Rayan Alharthi. All rights reserved.
+  </p>
+
+</footer>
+
+<script>
+let lang = 'en';
+
+function setLanguage(value) {
+  lang = value === 'ar' ? 'ar' : 'en';
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir =
+    lang === 'ar' ? 'rtl' : 'ltr';
+
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+
+  document.getElementById('language').textContent =
+    lang === 'ar' ? 'English' : 'العربية';
+
+  document.title = lang === 'ar'
+    ? "Loading Station Tycoon | ريان الحارثي"
+    : "Loading Station Tycoon | Rayan Alharthi";
+
+  try {
+    localStorage.setItem('language', lang);
+  } catch (e) {}
+}
+
+document.getElementById('language')
+  .addEventListener('click', () => {
+    setLanguage(lang === 'en' ? 'ar' : 'en');
+  });
+
+try {
+  setLanguage(localStorage.getItem('language') || 'en');
+} catch (e) {
+  setLanguage('en');
+}
+</script>
+
+</body>
+</html>
