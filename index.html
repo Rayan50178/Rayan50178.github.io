@@ -1,148 +1,293 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0D1117">
-<meta name="description" content="Rayan Alharthi, independent game developer from Saudi Arabia.">
-<title>Rayan Alharthi | Game Developer</title>
+
+<title>Rayan Alharthi | Independent Game Developer</title>
+
+<meta name="description" content="Official website of Rayan Alharthi, an independent game developer from Saudi Arabia. Discover Don't Burst and Loading Station Tycoon.">
+
+<meta property="og:title" content="Rayan Alharthi | Game Developer">
+<meta property="og:description" content="Discover mobile games developed by Rayan Alharthi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rayan50178.github.io/">
+
+<link rel="canonical" href="https://rayan50178.github.io/">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  background:#0D1117;
-  color:#F5F5F5;
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;
-  line-height:1.6;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-nav{
-  max-width:1100px;
-  margin:auto;
-  padding:22px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
+
+html {
+  scroll-behavior: smooth;
 }
-.brand{font-size:25px;font-weight:800}
-.accent{color:#B5EE57}
-nav a{
-  color:#A0A8B3;
-  text-decoration:none;
-  margin-inline:8px;
-  font-size:14px;
+
+body {
+  background: #0D1117;
+  color: #F5F5F5;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
-.lang{
-  background:#161B22;
-  border:1px solid #30363D;
-  color:#fff;
-  padding:8px 13px;
-  border-radius:8px;
-  cursor:pointer;
+
+nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
-.hero{
-  max-width:1100px;
-  margin:auto;
-  padding:65px 24px 50px;
+
+.brand {
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #FFFFFF;
 }
-.eyebrow{
-  color:#B5EE57;
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:2px;
+
+.accent {
+  color: #B5EE57;
 }
-h1{
-  font-size:clamp(44px,8vw,85px);
-  line-height:1.15;
-  margin:18px 0;
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
 }
-.hero p{
-  color:#A0A8B3;
-  max-width:580px;
-  font-size:18px;
+
+.nav-links a {
+  color: #A0A8B3;
+  text-decoration: none;
+  font-size: 14px;
 }
-.button{
-  display:inline-block;
-  background:#B5EE57;
-  color:#102D25;
-  padding:13px 23px;
-  border-radius:10px;
-  font-weight:700;
-  text-decoration:none;
-  margin-top:24px;
+
+.nav-links a:hover {
+  color: #B5EE57;
 }
-section{
-  max-width:1100px;
-  margin:auto;
-  padding:35px 24px;
+
+.lang {
+  background: #161B22;
+  border: 1px solid #30363D;
+  color: white;
+  padding: 8px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
 }
-h2{font-size:30px;margin-bottom:22px}
-.games{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
-  gap:20px;
+
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 24px 50px;
 }
-.game{
-  background:#161B22;
-  border:1px solid #30363D;
-  border-radius:22px;
-  padding:25px;
-  transition:transform .2s,border-color .2s;
+
+.eyebrow {
+  color: #B5EE57;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
-.game:hover{
-  transform:translateY(-3px);
-  border-color:#B5EE57;
+
+h1 {
+  font-size: clamp(44px, 8vw, 85px);
+  line-height: 1.15;
+  margin: 18px 0;
 }
-.game-header{
-  display:flex;
-  align-items:center;
-  gap:17px;
-  margin-bottom:20px;
+
+.hero p {
+  color: #A0A8B3;
+  max-width: 580px;
+  font-size: 18px;
 }
-.game-icon{
-  width:88px;
-  height:88px;
-  object-fit:cover;
-  border-radius:21px;
+
+.button {
+  display: inline-block;
+  background: #B5EE57;
+  color: #102D25;
+  padding: 13px 23px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 24px;
 }
-.status{
-  color:#B5EE57;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:1px;
+
+.button:hover {
+  opacity: .85;
 }
-.game h3{font-size:23px;margin-top:5px}
-.game p,.about p{color:#A0A8B3}
-.platform{
-  display:inline-block;
-  background:#21262D;
-  padding:6px 12px;
-  border-radius:7px;
-  margin-top:20px;
-  font-size:12px;
-  color:#D0D5DD;
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 35px 24px;
 }
-footer{
-  border-top:1px solid #30363D;
-  text-align:center;
-  padding:28px 20px;
-  margin-top:40px;
-  color:#A0A8B3;
-  font-size:13px;
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 22px;
 }
-a:focus-visible,button:focus-visible{
-  outline:2px solid #B5EE57;
-  outline-offset:4px;
+
+.games {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 20px;
 }
-@media(max-width:480px){
-  .hero{padding-top:45px}
-  nav a{margin-inline:5px}
-  .game-icon{width:76px;height:76px}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  background: #161B22;
+  border: 1px solid #30363D;
+  border-radius: 22px;
+  padding: 25px;
+  color: #F5F5F5;
+  text-decoration: none;
+  transition: transform .2s, border-color .2s;
 }
-@media(prefers-reduced-motion:reduce){
-  *{scroll-behavior:auto!important;transition:none!important}
+
+.game:hover {
+  transform: translateY(-3px);
+  border-color: #B5EE57;
+}
+
+.game-header {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 20px;
+  min-height: 88px;
+}
+
+.game-icon {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 21px;
+  flex-shrink: 0;
+}
+
+.status {
+  color: #B5EE57;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.development {
+  color: #E3A54F;
+}
+
+.game h3 {
+  font-size: 23px;
+  margin-top: 5px;
+}
+
+.game p,
+.about p {
+  color: #A0A8B3;
+}
+
+.game-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.platform {
+  display: inline-block;
+  background: #21262D;
+  padding: 6px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  color: #D0D5DD;
+}
+
+.game-link {
+  display: inline-block;
+  background: #B5EE57;
+  color: #102D25;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+footer {
+  border-top: 1px solid #30363D;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+  color: #A0A8B3;
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: #B5EE57;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #B5EE57;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 20px 16px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-top: 45px;
+  }
+
+  .game-icon {
+    width: 76px;
+    height: 76px;
+  }
+
+  .game {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
 }
 </style>
 </head>
@@ -150,132 +295,268 @@ a:focus-visible,button:focus-visible{
 <body>
 
 <nav>
-  <div class="brand">RA<span class="accent">.</span></div>
-  <div>
-    <a href="#games" data-en="Games" data-ar="ألعابي">Games</a>
-    <a href="#about" data-en="About" data-ar="نبذة">About</a>
-    <button class="lang" id="language">العربية</button>
+
+  <a class="brand" href="./" aria-label="Home">
+    RA<span class="accent">.</span>
+  </a>
+
+  <div class="nav-links">
+
+    <a href="#games"
+       data-en="Games"
+       data-ar="ألعابي">
+      Games
+    </a>
+
+    <a href="#about"
+       data-en="About"
+       data-ar="نبذة">
+      About
+    </a>
+
+    <a href="./support.html"
+       data-en="Support"
+       data-ar="الدعم">
+      Support
+    </a>
+
+    <button class="lang"
+            id="language"
+            type="button">
+      العربية
+    </button>
+
   </div>
+
 </nav>
 
 <header class="hero">
+
   <div class="eyebrow"
-    data-en="INDEPENDENT GAME DEVELOPER"
-    data-ar="مطور ألعاب مستقل">
+       data-en="INDEPENDENT GAME DEVELOPER"
+       data-ar="مطور ألعاب مستقل">
     INDEPENDENT GAME DEVELOPER
   </div>
 
   <h1>
-    <span data-en="Rayan Alharthi" data-ar="ريان الحارثي">Rayan Alharthi</span><span class="accent">.</span>
+    <span data-en="Rayan Alharthi"
+          data-ar="ريان الحارثي">Rayan Alharthi</span><span class="accent">.</span>
   </h1>
 
   <p data-en="An independent game developer from Saudi Arabia, creating fun, engaging and memorable mobile games."
      data-ar="مطور ألعاب مستقل من المملكة العربية السعودية، أسعى لصناعة ألعاب جوال ممتعة وتجارب لا تُنسى.">
-     An independent game developer from Saudi Arabia, creating fun, engaging and memorable mobile games.
+    An independent game developer from Saudi Arabia,
+    creating fun, engaging and memorable mobile games.
   </p>
 
-  <a class="button" href="#games"
+  <a class="button"
+     href="#games"
      data-en="Explore My Games"
      data-ar="استكشف ألعابي">
-     Explore My Games
+    Explore My Games
   </a>
+
 </header>
 
 <main>
+
 <section id="games">
+
   <h2>
-    <span data-en="My Games" data-ar="ألعابي">My Games</span><span class="accent">.</span>
+    <span data-en="My Games"
+          data-ar="ألعابي">My Games</span><span class="accent">.</span>
   </h2>
 
   <div class="games">
 
-    <article class="game">
+    <!-- DON'T BURST -->
+
+    <a class="game" href="./dontburst.html">
+
       <div class="game-header">
+
         <img class="game-icon"
              src="./dontburst.png"
-             alt="Don't Burst app icon">
+             alt="Don't Burst app icon"
+             width="88"
+             height="88">
+
         <div>
+
           <span class="status"
-                data-en="IN TESTING"
-                data-ar="قيد الاختبار">IN TESTING</span>
-          <h3>Don't Burst</h3>
+                data-en="COMING SOON"
+                data-ar="قريبًا">
+            COMING SOON
+          </span>
+
+          <h3 dir="ltr">Don't Burst</h3>
+
         </div>
+
       </div>
 
-      <p data-en="Test your reflexes, survive the challenge and beat your high score. One more try?"
-         data-ar="اختبر سرعة استجابتك، وتجاوز العقبات وحطم رقمك القياسي. محاولة أخرى؟">
-         Test your reflexes, survive the challenge and beat your high score. One more try?
+      <p data-en="Master your timing, manage rising pressure, and keep the bubbles from bursting. How high can you score?"
+         data-ar="أتقن توقيتك، وتحكّم بالضغط المتزايد، وامنع الفقاعات من الانفجار. إلى أي رقم يمكنك الوصول؟">
+        Master your timing, manage rising pressure,
+        and keep the bubbles from bursting.
+        How high can you score?
       </p>
 
-      <span class="platform">iOS / Android</span>
-    </article>
+      <div class="game-bottom">
 
-    <article class="game">
-      <span class="status"
-            data-en="IN DEVELOPMENT"
-            data-ar="قيد التطوير">IN DEVELOPMENT</span>
+        <span class="platform">
+          iOS / Android
+        </span>
 
-      <h3>Loading Station Tycoon</h3>
+        <span class="game-link"
+              data-en="View Game"
+              data-ar="عرض اللعبة">
+          View Game
+        </span>
 
-      <p data-en="Build, manage and expand your own loading station."
-         data-ar="ابنِ محطة التحميل الخاصة بك وأدر عملياتها ووسّع أعمالك.">
-         Build, manage and expand your own loading station.
+      </div>
+
+    </a>
+
+    <!-- LOADING STATION TYCOON -->
+
+    <a class="game" href="./loadingstation.html">
+
+      <div class="game-header">
+
+        <div>
+
+          <span class="status development"
+                data-en="IN DEVELOPMENT"
+                data-ar="قيد التطوير">
+            IN DEVELOPMENT
+          </span>
+
+          <h3 dir="ltr">
+            Loading Station Tycoon
+          </h3>
+
+        </div>
+
+      </div>
+
+      <p data-en="Build, manage and expand your own loading station. Upgrade equipment, hire operators and grow your business."
+         data-ar="ابنِ محطة التحميل الخاصة بك وأدر عملياتها. طوّر معداتك، ووظّف المشغلين، ووسّع أعمالك.">
+        Build, manage and expand your own loading
+        station. Upgrade equipment, hire operators
+        and grow your business.
       </p>
 
-      <span class="platform"
-            data-en="Mobile Game"
-            data-ar="لعبة جوال">Mobile Game</span>
-    </article>
+      <div class="game-bottom">
+
+        <span class="platform"
+              data-en="Mobile Game"
+              data-ar="لعبة جوال">
+          Mobile Game
+        </span>
+
+        <span class="game-link"
+              data-en="View Game"
+              data-ar="عرض اللعبة">
+          View Game
+        </span>
+
+      </div>
+
+    </a>
 
   </div>
+
 </section>
 
 <section id="about" class="about">
+
   <h2>
-    <span data-en="About Me" data-ar="نبذة عني">About Me</span><span class="accent">.</span>
+    <span data-en="About Me"
+          data-ar="نبذة عني">About Me</span><span class="accent">.</span>
   </h2>
 
   <p data-en="I'm Rayan Alharthi, an independent game developer from Saudi Arabia with a passion for creating enjoyable and accessible gaming experiences."
      data-ar="أنا ريان الحارثي، مطور ألعاب سعودي مستقل، شغوف بابتكار تجارب ألعاب ممتعة وسهلة الوصول للجميع.">
-     I'm Rayan Alharthi, an independent game developer from Saudi Arabia with a passion for creating enjoyable and accessible gaming experiences.
+    I'm Rayan Alharthi, an independent game developer
+    from Saudi Arabia with a passion for creating
+    enjoyable and accessible gaming experiences.
   </p>
+
 </section>
+
 </main>
 
 <footer>
+
+  <div class="footer-links">
+
+    <a href="./"
+       data-en="Home"
+       data-ar="الرئيسية">
+      Home
+    </a>
+
+    <a href="#games"
+       data-en="Games"
+       data-ar="الألعاب">
+      Games
+    </a>
+
+    <a href="./support.html"
+       data-en="Support"
+       data-ar="الدعم الفني">
+      Support
+    </a>
+
+  </div>
+
   <span data-en="© 2026 Rayan Alharthi. All rights reserved."
         data-ar="© 2026 ريان الحارثي. جميع الحقوق محفوظة.">
-        © 2026 Rayan Alharthi. All rights reserved.
+    © 2026 Rayan Alharthi. All rights reserved.
   </span>
+
 </footer>
 
 <script>
 let lang = 'en';
 
-function setLanguage(value){
-  lang = value;
-  document.documentElement.lang = value;
-  document.documentElement.dir = value === 'ar' ? 'rtl' : 'ltr';
+function setLanguage(value) {
+
+  lang = value === 'ar' ? 'ar' : 'en';
+
+  document.documentElement.lang = lang;
+
+  document.documentElement.dir =
+    lang === 'ar' ? 'rtl' : 'ltr';
 
   document.querySelectorAll('[data-en]').forEach(el => {
-    el.textContent = el.dataset[value];
+    el.textContent = el.dataset[lang];
   });
 
   document.getElementById('language').textContent =
-    value === 'ar' ? 'English' : 'العربية';
+    lang === 'ar' ? 'English' : 'العربية';
 
-  try{localStorage.setItem('language',value)}catch(e){}
+  document.title = lang === 'ar'
+    ? 'ريان الحارثي | مطور ألعاب مستقل'
+    : 'Rayan Alharthi | Independent Game Developer';
+
+  try {
+    localStorage.setItem('language', lang);
+  } catch (e) {}
+
 }
 
-document.getElementById('language').addEventListener('click',()=>{
-  setLanguage(lang === 'en' ? 'ar' : 'en');
-});
+document.getElementById('language')
+  .addEventListener('click', () => {
+    setLanguage(lang === 'en' ? 'ar' : 'en');
+  });
 
-try{
-  if(localStorage.getItem('language') === 'ar'){
-    setLanguage('ar');
-  }
-}catch(e){}
+try {
+  setLanguage(localStorage.getItem('language') || 'en');
+} catch (e) {
+  setLanguage('en');
+}
 </script>
 
 </body>
