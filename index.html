@@ -1,154 +1,148 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0D1117">
-<meta name="description" content="Rayan Alharthi, independent game developer from Saudi Arabia. Discover my games and upcoming projects.">
-
-<title>Rayan Alharthi | Independent Game Developer</title>
+<meta name="description" content="Rayan Alharthi, independent game developer from Saudi Arabia.">
+<title>Rayan Alharthi | Game Developer</title>
 
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:#0D1117;
+  color:#F5F5F5;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.6;
 }
-
-html {
-  scroll-behavior: smooth;
+nav{
+  max-width:1100px;
+  margin:auto;
+  padding:22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
 }
-
-body {
-  background: #0D1117;
-  color: #F5F5F5;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  line-height: 1.6;
+.brand{font-size:25px;font-weight:800}
+.accent{color:#B5EE57}
+nav a{
+  color:#A0A8B3;
+  text-decoration:none;
+  margin-inline:8px;
+  font-size:14px;
 }
-
-nav {
-  max-width: 1100px;
-  margin: auto;
-  padding: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+.lang{
+  background:#161B22;
+  border:1px solid #30363D;
+  color:#fff;
+  padding:8px 13px;
+  border-radius:8px;
+  cursor:pointer;
 }
-
-.brand {
-  font-size: 23px;
-  font-weight: 800;
-  letter-spacing: -1px;
+.hero{
+  max-width:1100px;
+  margin:auto;
+  padding:65px 24px 50px;
 }
-
-.accent {
-  color: #B5EE57;
+.eyebrow{
+  color:#B5EE57;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
 }
-
-nav a {
-  color: #A0A8B3;
-  text-decoration: none;
-  margin-left: 16px;
-  font-size: 14px;
+h1{
+  font-size:clamp(44px,8vw,85px);
+  line-height:1.15;
+  margin:18px 0;
 }
-
-.hero {
-  max-width: 1100px;
-  margin: auto;
-  padding: 100px 24px 90px;
+.hero p{
+  color:#A0A8B3;
+  max-width:580px;
+  font-size:18px;
 }
-
-.eyebrow {
-  color: #B5EE57;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 3px;
+.button{
+  display:inline-block;
+  background:#B5EE57;
+  color:#102D25;
+  padding:13px 23px;
+  border-radius:10px;
+  font-weight:700;
+  text-decoration:none;
+  margin-top:24px;
 }
-
-h1 {
-  font-size: clamp(42px, 9vw, 88px);
-  line-height: 1.1;
-  letter-spacing: -2px;
-  margin: 20px 0;
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:35px 24px;
 }
-
-.hero p {
-  color: #A0A8B3;
-  max-width: 550px;
-  font-size: 18px;
+h2{font-size:30px;margin-bottom:22px}
+.games{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+  gap:20px;
 }
-
-.button {
-  display: inline-block;
-  background: #B5EE57;
-  color: #102D25;
-  padding: 14px 26px;
-  border-radius: 10px;
-  font-weight: 700;
-  text-decoration: none;
-  margin-top: 28px;
+.game{
+  background:#161B22;
+  border:1px solid #30363D;
+  border-radius:22px;
+  padding:25px;
+  transition:transform .2s,border-color .2s;
 }
-
-section {
-  max-width: 1100px;
-  margin: auto;
-  padding: 50px 24px;
+.game:hover{
+  transform:translateY(-3px);
+  border-color:#B5EE57;
 }
-
-h2 {
-  font-size: 30px;
-  margin-bottom: 24px;
+.game-header{
+  display:flex;
+  align-items:center;
+  gap:17px;
+  margin-bottom:20px;
 }
-
-.games {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-  gap: 20px;
+.game-icon{
+  width:88px;
+  height:88px;
+  object-fit:cover;
+  border-radius:21px;
 }
-
-.game {
-  background: #161B22;
-  border: 1px solid #30363D;
-  border-radius: 20px;
-  padding: 28px;
+.status{
+  color:#B5EE57;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
 }
-
-.status {
-  color: #B5EE57;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
+.game h3{font-size:23px;margin-top:5px}
+.game p,.about p{color:#A0A8B3}
+.platform{
+  display:inline-block;
+  background:#21262D;
+  padding:6px 12px;
+  border-radius:7px;
+  margin-top:20px;
+  font-size:12px;
+  color:#D0D5DD;
 }
-
-.game h3 {
-  font-size: 27px;
-  margin: 14px 0;
+footer{
+  border-top:1px solid #30363D;
+  text-align:center;
+  padding:28px 20px;
+  margin-top:40px;
+  color:#A0A8B3;
+  font-size:13px;
 }
-
-.game p, .about p {
-  color: #A0A8B3;
+a:focus-visible,button:focus-visible{
+  outline:2px solid #B5EE57;
+  outline-offset:4px;
 }
-
-.platform {
-  display: inline-block;
-  margin-top: 24px;
-  color: #A0A8B3;
-  font-size: 13px;
+@media(max-width:480px){
+  .hero{padding-top:45px}
+  nav a{margin-inline:5px}
+  .game-icon{width:76px;height:76px}
 }
-
-footer {
-  border-top: 1px solid #30363D;
-  text-align: center;
-  padding: 32px 20px;
-  margin-top: 60px;
-  font-size: 13px;
-  color: #A0A8B3;
-}
-
-a:focus-visible {
-  outline: 2px solid #B5EE57;
-  outline-offset: 5px;
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important}
 }
 </style>
 </head>
@@ -158,72 +152,131 @@ a:focus-visible {
 <nav>
   <div class="brand">RA<span class="accent">.</span></div>
   <div>
-    <a href="#games">Games</a>
-    <a href="#about">About</a>
+    <a href="#games" data-en="Games" data-ar="ألعابي">Games</a>
+    <a href="#about" data-en="About" data-ar="نبذة">About</a>
+    <button class="lang" id="language">العربية</button>
   </div>
 </nav>
 
 <header class="hero">
-  <span class="eyebrow">
+  <div class="eyebrow"
+    data-en="INDEPENDENT GAME DEVELOPER"
+    data-ar="مطور ألعاب مستقل">
     INDEPENDENT GAME DEVELOPER
-  </span>
+  </div>
 
-  <h1>Rayan<br>Alharthi<span class="accent">.</span></h1>
+  <h1>
+    <span data-en="Rayan Alharthi" data-ar="ريان الحارثي">Rayan Alharthi</span><span class="accent">.</span>
+  </h1>
 
-  <p>
-    An independent game developer from Saudi Arabia,
-    creating fun, engaging and memorable mobile games.
+  <p data-en="An independent game developer from Saudi Arabia, creating fun, engaging and memorable mobile games."
+     data-ar="مطور ألعاب مستقل من المملكة العربية السعودية، أسعى لصناعة ألعاب جوال ممتعة وتجارب لا تُنسى.">
+     An independent game developer from Saudi Arabia, creating fun, engaging and memorable mobile games.
   </p>
 
-  <a class="button" href="#games">Explore My Games</a>
+  <a class="button" href="#games"
+     data-en="Explore My Games"
+     data-ar="استكشف ألعابي">
+     Explore My Games
+  </a>
 </header>
 
 <main>
-
 <section id="games">
-  <h2>My Games<span class="accent">.</span></h2>
+  <h2>
+    <span data-en="My Games" data-ar="ألعابي">My Games</span><span class="accent">.</span>
+  </h2>
 
   <div class="games">
 
     <article class="game">
-      <span class="status">IN TESTING</span>
-      <h3>Don't Burst</h3>
-      <p>
-        Test your reflexes, survive the challenge
-        and beat your high score.
-        One more try?
+      <div class="game-header">
+        <img class="game-icon"
+             src="./dontburst.png"
+             alt="Don't Burst app icon">
+        <div>
+          <span class="status"
+                data-en="IN TESTING"
+                data-ar="قيد الاختبار">IN TESTING</span>
+          <h3>Don't Burst</h3>
+        </div>
+      </div>
+
+      <p data-en="Test your reflexes, survive the challenge and beat your high score. One more try?"
+         data-ar="اختبر سرعة استجابتك، وتجاوز العقبات وحطم رقمك القياسي. محاولة أخرى؟">
+         Test your reflexes, survive the challenge and beat your high score. One more try?
       </p>
+
       <span class="platform">iOS / Android</span>
     </article>
 
     <article class="game">
-      <span class="status">IN DEVELOPMENT</span>
+      <span class="status"
+            data-en="IN DEVELOPMENT"
+            data-ar="قيد التطوير">IN DEVELOPMENT</span>
+
       <h3>Loading Station Tycoon</h3>
-      <p>
-        Build, manage and expand your own
-        loading station.
+
+      <p data-en="Build, manage and expand your own loading station."
+         data-ar="ابنِ محطة التحميل الخاصة بك وأدر عملياتها ووسّع أعمالك.">
+         Build, manage and expand your own loading station.
       </p>
-      <span class="platform">Mobile Game</span>
+
+      <span class="platform"
+            data-en="Mobile Game"
+            data-ar="لعبة جوال">Mobile Game</span>
     </article>
 
   </div>
 </section>
 
 <section id="about" class="about">
-  <h2>About Me<span class="accent">.</span></h2>
+  <h2>
+    <span data-en="About Me" data-ar="نبذة عني">About Me</span><span class="accent">.</span>
+  </h2>
 
-  <p>
-    I'm Rayan Alharthi, an independent game developer
-    from Saudi Arabia with a passion for creating
-    enjoyable and accessible gaming experiences.
+  <p data-en="I'm Rayan Alharthi, an independent game developer from Saudi Arabia with a passion for creating enjoyable and accessible gaming experiences."
+     data-ar="أنا ريان الحارثي، مطور ألعاب سعودي مستقل، شغوف بابتكار تجارب ألعاب ممتعة وسهلة الوصول للجميع.">
+     I'm Rayan Alharthi, an independent game developer from Saudi Arabia with a passion for creating enjoyable and accessible gaming experiences.
   </p>
 </section>
-
 </main>
 
 <footer>
-  © 2026 Rayan Alharthi. All rights reserved.
+  <span data-en="© 2026 Rayan Alharthi. All rights reserved."
+        data-ar="© 2026 ريان الحارثي. جميع الحقوق محفوظة.">
+        © 2026 Rayan Alharthi. All rights reserved.
+  </span>
 </footer>
+
+<script>
+let lang = 'en';
+
+function setLanguage(value){
+  lang = value;
+  document.documentElement.lang = value;
+  document.documentElement.dir = value === 'ar' ? 'rtl' : 'ltr';
+
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.dataset[value];
+  });
+
+  document.getElementById('language').textContent =
+    value === 'ar' ? 'English' : 'العربية';
+
+  try{localStorage.setItem('language',value)}catch(e){}
+}
+
+document.getElementById('language').addEventListener('click',()=>{
+  setLanguage(lang === 'en' ? 'ar' : 'en');
+});
+
+try{
+  if(localStorage.getItem('language') === 'ar'){
+    setLanguage('ar');
+  }
+}catch(e){}
+</script>
 
 </body>
 </html>
