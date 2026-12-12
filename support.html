@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0D1117">
+<meta name="description" content="Official game support for games developed by Rayan Alharthi.">
+<title>Game Support | Rayan Alharthi</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#0D1117;
+  color:#F5F5F5;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.7;
+}
+nav{
+  max-width:800px;
+  margin:auto;
+  padding:24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+a{color:#B5EE57;text-decoration:none}
+.brand{font-size:25px;font-weight:800}
+.lang{
+  background:#161B22;
+  border:1px solid #30363D;
+  color:white;
+  padding:10px 15px;
+  border-radius:9px;
+  cursor:pointer;
+}
+main{
+  max-width:800px;
+  margin:auto;
+  padding:30px 24px;
+}
+h1{font-size:40px;line-height:1.2}
+h2{font-size:23px}
+p,li{color:#A0A8B3}
+.accent{color:#B5EE57}
+.card{
+  background:#161B22;
+  border:1px solid #30363D;
+  border-radius:20px;
+  padding:24px;
+  margin:24px 0;
+}
+.button{
+  display:inline-block;
+  padding:13px 22px;
+  background:#B5EE57;
+  color:#102D25;
+  border-radius:10px;
+  font-weight:bold;
+}
+.email{overflow-wrap:anywhere}
+footer{
+  text-align:center;
+  color:#A0A8B3;
+  padding:30px 20px;
+  font-size:13px;
+  border-top:1px solid #30363D;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="brand" href="./">RA<span class="accent">.</span></a>
+  <button class="lang" id="language">العربية</button>
+</nav>
+
+<main>
+
+<h1>
+<span data-en="Game Support" data-ar="الدعم الفني">Game Support</span><span class="accent">.</span>
+</h1>
+
+<p data-en="Need help with one of my games? I'm here to help."
+   data-ar="تحتاج مساعدة في إحدى ألعابي؟ يسعدني مساعدتك.">
+Need help with one of my games? I'm here to help.
+</p>
+
+<div class="card">
+<h2 data-en="Contact Support" data-ar="تواصل مع الدعم الفني">
+Contact Support
+</h2>
+
+<p data-en="For technical issues, bug reports, purchase problems or feedback, please contact me by email."
+   data-ar="للمشكلات التقنية أو الأخطاء أو مشكلات المشتريات أو الاقتراحات، يرجى التواصل معي عبر البريد الإلكتروني.">
+For technical issues, bug reports, purchase problems or feedback, please contact me by email.
+</p>
+
+<p class="email">
+<a href="mailto:rayanalharthi.games@gmail.com">
+rayanalharthi.games@gmail.com
+</a>
+</p>
+
+<a class="button"
+   href="mailto:rayanalharthi.games@gmail.com?subject=Game%20Support"
+   data-en="Send Email"
+   data-ar="إرسال بريد إلكتروني">
+Send Email
+</a>
+</div>
+
+<div class="card">
+<h2 data-en="Reporting an Issue" data-ar="الإبلاغ عن مشكلة">
+Reporting an Issue
+</h2>
+
+<p data-en="To help me investigate your issue, please include:"
+   data-ar="لمساعدتي في معرفة سبب المشكلة، يرجى إرفاق المعلومات التالية:">
+To help me investigate your issue, please include:
+</p>
+
+<ul>
+<li data-en="Game name" data-ar="اسم اللعبة">Game name</li>
+<li data-en="Device model" data-ar="موديل جهازك">Device model</li>
+<li data-en="Operating system version" data-ar="إصدار نظام التشغيل">Operating system version</li>
+<li data-en="Game version" data-ar="إصدار اللعبة">Game version</li>
+<li data-en="Description of the issue" data-ar="وصف المشكلة">Description of the issue</li>
+<li data-en="Screenshots, if available" data-ar="صور للمشكلة إن وجدت">Screenshots, if available</li>
+</ul>
+
+<p data-en="Never include passwords or payment card details."
+   data-ar="يرجى عدم إرسال كلمات المرور أو بيانات البطاقات البنكية.">
+Never include passwords or payment card details.
+</p>
+</div>
+
+<div class="card">
+<h2 data-en="Feedback and Suggestions" data-ar="الملاحظات والاقتراحات">
+Feedback and Suggestions
+</h2>
+
+<p data-en="Your feedback helps me improve my games. Suggestions and ideas are always welcome."
+   data-ar="ملاحظاتك تساعدني على تطوير ألعابي وتحسينها. جميع الاقتراحات والأفكار مرحب بها.">
+Your feedback helps me improve my games. Suggestions and ideas are always welcome.
+</p>
+</div>
+
+<a href="./" data-en="Back to Home" data-ar="العودة للرئيسية">
+Back to Home
+</a>
+
+</main>
+
+<footer>
+<span data-en="© 2026 Rayan Alharthi. All rights reserved."
+      data-ar="© 2026 ريان الحارثي. جميع الحقوق محفوظة.">
+© 2026 Rayan Alharthi. All rights reserved.
+</span>
+</footer>
+
+<script>
+let lang='en';
+
+function setLanguage(value){
+  lang=value;
+  document.documentElement.lang=value;
+  document.documentElement.dir=value==='ar'?'rtl':'ltr';
+
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    el.textContent=el.dataset[value];
+  });
+
+  document.getElementById('language').textContent=
+    value==='ar'?'English':'العربية';
+
+  try{localStorage.setItem('language',value)}catch(e){}
+}
+
+document.getElementById('language').addEventListener('click',()=>{
+  setLanguage(lang==='en'?'ar':'en');
+});
+
+try{
+  if(localStorage.getItem('language')==='ar'){
+    setLanguage('ar');
+  }
+}catch(e){}
+</script>
+
+</body>
+</html>
